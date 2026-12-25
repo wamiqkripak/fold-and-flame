@@ -18,9 +18,14 @@ Visit http://localhost:8000. No account, payment, API key or server-side compone
 - Searchable, filterable sample menu, local demo bag and table preview
 - Desktop/mobile layout; system reduced-motion preference and image fallback
 
+## Design evolution
+
+Explore [V1–V5: screenshots, scroll previews and changelog](version-history/README.md), from the original build to the current Studio edition.
+
 ## Licenses and attribution
 
 Original project code: MIT, see LICENSE. Included third-party libraries, fonts, photographs and models retain their own separate licenses. See ASSET-CREDITS.md and included license notices.
 
 This is a fictional portfolio experiment, not a commissioned restaurant or a commercial booking service.
+
 
