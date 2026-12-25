@@ -1,0 +1,10 @@
+.env
+.env.*
+*.pem
+*.key
+*.log
+*.bak
+node_modules/
+dist/
+review/
+.reanimate/
